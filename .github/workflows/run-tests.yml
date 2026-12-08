@@ -1,22 +1,12 @@
 name: run-tests
 
+# no `paths:` filter: the P8.5 test jobs are required checks; a filtered workflow never
+# reports on docs-only PRs and blocks them.
 on:
   push:
     branches: [ main ]
-    paths:
-      - '**/*.php'
-      - 'composer.json'
-      - 'composer.lock'
-      - 'phpunit.xml.dist'
-      - '.github/workflows/run-tests.yml'
   pull_request:
     branches: [ main ]
-    paths:
-      - '**/*.php'
-      - 'composer.json'
-      - 'composer.lock'
-      - 'phpunit.xml.dist'
-      - '.github/workflows/run-tests.yml'
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
