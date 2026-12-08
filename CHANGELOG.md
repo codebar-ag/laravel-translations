@@ -4,7 +4,12 @@ All notable changes to `laravel-translations` will be documented in this file.
 
 ## Unreleased
 
-- Breaking: PHP 8.x–8.4 are no longer supported; PHP 8.5 is required.
+### Breaking
+- v14 supports PHP 8.5 and Laravel 13 only; PHP 8.4 is no longer supported.
+
+### Changed
+- Dependencies: no constraint or version changes this month; every direct dependency already allows its newest release.
+- CI tests PHP 8.5 with Laravel 13; the release workflow also tags merged pull requests from forks.
 
 ## 1.0.0 - 2026-03-19
 

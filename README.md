@@ -13,7 +13,13 @@
 
 | Package | PHP | Laravel |
 |:--|:--|:--|
-| current | 8.5.* | 13.x |
+| v14.x | 8.5 | 13 |
+| v13.x | 8.4 – 8.5 | 13 |
+
+### Upgrading to v14
+
+v14 requires PHP 8.5 and Laravel 13; PHP 8.4 is no longer supported. The public API and the
+commands are unchanged.
 
 ## Installation
 
